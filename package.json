@@ -1,0 +1,44 @@
+{
+  "name": "rumor-buster-agent",
+  "version": "1.0.0",
+  "description": "清峰侠Agent桌面应用",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build-frontend": "cd frontend && npm run build",
+    "build:electron": "npm run build-frontend && electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.qingfengxia.agent",
+    "productName": "清峰侠Agent",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "frontend/dist/**/*",
+      "electron/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "backend-dist/",
+        "to": "backend",
+        "filter": ["**/*"]
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "sign": null,
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}

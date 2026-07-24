@@ -1,0 +1,35 @@
+# 构建缓存和输出
+.electron-builder-cache/
+.electron-cache/
+.py-packages/
+.pyinstaller-build/
+backend-dist/
+dist-electron/
+frontend/dist/
+
+# IDE配置
+.idea/
+.vscode/
+
+# Python缓存和编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据库文件（包含用户数据）
+rumor_buster.db
+backend/rumor_buster.db
+
+# 环境变量（可能包含敏感信息）
+.env
+
+# 构建日志
+*.log
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# npm缓存
+node_modules/

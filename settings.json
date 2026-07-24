@@ -1,0 +1,9 @@
+{
+  "doubao_api_key": "",
+  "doubao_model": "",
+  "qwen_api_key": "",
+  "qwen_model": "",
+  "ernie_api_key": "",
+  "ernie_model": "",
+  "default_model": "doubao"
+}
